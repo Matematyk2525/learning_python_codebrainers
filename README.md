@@ -1,0 +1,2 @@
+# learning_python_codebrainers
+Kurs tester manualny/automatyzujacy codebrainers
